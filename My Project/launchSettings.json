@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Clase15": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:18854;http://localhost:18855"
+    }
+  }
+}
